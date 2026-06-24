@@ -1,0 +1,14 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/SearchBLL/bin/Debug
+/SearchBLL/obj/Debug
+/SearchDAL/.vs
+/SearchDAL/bin/Debug
+/SearchDAL/obj/Debug
+/SearchSHARE/bin/Debug
+/SearchSHARE/obj/Debug
+/TestGoogleRequest/.vs
+/TestGoogleRequest/obj/Debug
